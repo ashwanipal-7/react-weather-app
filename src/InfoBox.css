@@ -1,0 +1,9 @@
+.weatherBox{
+    width: 400px;
+}
+.weatherCard{
+    margin: auto;
+}
+.weather-card-desc p{
+    font-size: 1rem;
+}

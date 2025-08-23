@@ -1,0 +1,12 @@
+.searchBox{
+    margin: auto;
+}
+
+.searchForm{
+    margin-bottom: 15px;
+    color: #000;
+}
+.errorMsg{
+    color: red;
+    font-weight: 600;
+}
